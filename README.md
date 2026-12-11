@@ -1,27 +1,37 @@
-# Dataset MPU6050 : mouvements
+# Données de Mahel
 
-Enregistrements IMU (accéléromètre + gyroscope) d'un MPU6050 relié à un ESP32, échantillonnés à **300 Hz**.
+Enregistrements IMU d'un MPU6050 relié à une XIAO ESP32-S3. Les sources ont été acquises à environ **300 Hz**; les copies de ce dépôt sont rééchantillonnées à **100 Hz**.
 
-Les classes sont : bruit, cercle, eclair, expe, huit et triangle.
+| Classe | Répétitions |
+|---|---:|
+| cercle | 200 |
+| eclair | 200 |
+| expe | 200 |
+| huit | 200 |
+| triangle | 200 |
 
-Les données sont rangées par personne, une branche chacune :
+## Organisation
 
-| Branche | Contenu |
-|---|---|
-| [`data_paco`](../../tree/data_paco) | enregistrements de Paco : 10 séances, 713 répétitions |
-| [`data_romain`](../../tree/data_romain) | données de Romain : 1039 répétitions, réelles et synthétiques |
-| [`data_maxime`](../../tree/data_maxime) | données de Maxime : 5 classes x 200 répétitions, à 100 Hz, normalisées |
-| [`data_jolann`](../../tree/data_jolann) | données de Jolann : 6 classes x 100 répétitions (dossier `data-jolann/`) |
-| [`data_aude`](../../tree/data_aude) | Aude : données à venir |
+`<classe>/mahel_<classe>_<nnn>_echantillon.csv` contient une répétition, avec 200 lignes réparties sur environ 2 secondes.
 
-Les branches `data_paco` et `data_romain` ont le même format :
-- `raw/` contient les séances complètes, en CSV avec leur fichier JSON de métadonnées ;
-- `classes/<classe>/` contient une répétition par fichier.
+Colonnes : `t_ms, ax_g, ay_g, az_g, gx_dps, gy_dps, gz_dps`. `t_ms` est le temps depuis le début de la répétition, par pas de 10 ms.
 
-Les colonnes sont `session_id, segment_id, label, sample_idx, t, ax, ay, az, gx, gy, gz`. Les accélérations sont en g et les vitesses angulaires en °/s.
+Repère de la baguette : x vers la gauche, y vers le haut, z vers l'avant.
 
-Pour récupérer une branche :
+## Normalisation
 
-```
-git clone -b data_paco https://github.com/Pacotiber/Dataset_mpu_movement.git
+Les copies sont normalisées **par enregistrement et par axe** : chaque canal a une moyenne proche de 0 et un écart-type de 1. Les moyennes et écarts-types utilisés avant normalisation sont consignés dans `normalization_stats.csv`.
+
+Ces copies suivent le format historique du dépôt. Elles ne remplacent pas les acquisitions brutes et ne sont pas celles utilisées par le pipeline de classification, qui applique une normalisation globale calculée uniquement sur le train.
+
+## Provenance
+
+`metadata.csv` distingue les acquisitions réelles et synthétiques, indique leur split et conserve les chemins source/parent. Les synthétiques sont réservés au train; validation et test contiennent uniquement des gestes réels.
+
+`sensor_outlier_corrections.csv` indique les valeurs hors plage interpolées en mémoire avant l'export. Les CSV source n'ont pas été modifiés ni inclus dans cette branche.
+
+Récupérer cette branche avec :
+
+```bash
+git clone -b data_mahel https://github.com/Pacotiber/Dataset_mpu_movement.git
 ```
