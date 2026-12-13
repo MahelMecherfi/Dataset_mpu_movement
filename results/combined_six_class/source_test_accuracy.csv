@@ -1,0 +1,11 @@
+model,source,samples,accuracy
+MLP,mahel,25,0.52
+MLP,paco,100,0.56
+CNN1D,mahel,25,0.76
+CNN1D,paco,100,0.31
+CNN1D_BatchNorm_Dropout,mahel,25,0.64
+CNN1D_BatchNorm_Dropout,paco,100,0.62
+Transformer,mahel,25,0.52
+Transformer,paco,100,0.35
+ResNet18,mahel,25,0.28
+ResNet18,paco,100,0.37

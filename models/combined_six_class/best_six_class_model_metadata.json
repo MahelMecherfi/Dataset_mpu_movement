@@ -1,0 +1,69 @@
+{
+  "architecture": "CNN1D_BatchNorm_Dropout",
+  "classes": [
+    "bruit",
+    "cercle",
+    "eclair",
+    "triangle",
+    "huit",
+    "expe"
+  ],
+  "features": [
+    "ax",
+    "ay",
+    "az",
+    "gx",
+    "gy",
+    "gz"
+  ],
+  "sequence_length": 200,
+  "sample_rate_hz": 100,
+  "normalization": {
+    "per_record": "axis-wise z-score calculated in memory",
+    "global": {
+      "features": [
+        "ax",
+        "ay",
+        "az",
+        "gx",
+        "gy",
+        "gz"
+      ],
+      "sequence_length": 200,
+      "mean": {
+        "ax": 7.957794839752452e-11,
+        "ay": -6.70590416529393e-10,
+        "az": -8.326828115912122e-10,
+        "gx": 9.366298708846088e-11,
+        "gy": -3.8400807533811587e-10,
+        "gz": 5.58189716670654e-10
+      },
+      "std": {
+        "ax": 0.9996107816696167,
+        "ay": 0.9997170567512512,
+        "az": 0.9996412396430969,
+        "gx": 0.9994577169418335,
+        "gy": 0.9995369911193848,
+        "gz": 0.9995059370994568
+      },
+      "constant_channels": []
+    }
+  },
+  "selection_metric": "validation_macro_f1",
+  "validation_metrics": {
+    "accuracy": 0.9242424242424242,
+    "macro_precision": 0.8708333333333332,
+    "macro_recall": 0.86260162601626,
+    "macro_f1": 0.8557771446660335
+  },
+  "test_metrics": {
+    "accuracy": 0.624,
+    "macro_precision": 0.3777930402930403,
+    "macro_recall": 0.6366666666666667,
+    "macro_f1": 0.4248069842221889
+  },
+  "test_source_counts": {
+    "paco": 100,
+    "mahel": 25
+  }
+}

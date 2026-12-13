@@ -1,0 +1,489 @@
+{
+  "sample_rate_hz": 100,
+  "sequence_length": 200,
+  "classes": [
+    "bruit",
+    "cercle",
+    "eclair",
+    "triangle",
+    "huit",
+    "expe"
+  ],
+  "normalization": "per-record z-score in memory, then train-only global z-score",
+  "orientation_alignment": "rotate physical-unit sequences to +Z gravity when a stable prefix is detected; report skipped alignments in metadata",
+  "paco_noise_validation_session": "session_20261211_122804",
+  "paco_noise_test_session": "session_20261209_171309",
+  "counts": [
+    {
+      "split": "test",
+      "class": "bruit",
+      "source": "paco",
+      "source_type": "real",
+      "count": 100
+    },
+    {
+      "split": "test",
+      "class": "cercle",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 5
+    },
+    {
+      "split": "test",
+      "class": "eclair",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 5
+    },
+    {
+      "split": "test",
+      "class": "expe",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 5
+    },
+    {
+      "split": "test",
+      "class": "huit",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 5
+    },
+    {
+      "split": "test",
+      "class": "triangle",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 5
+    },
+    {
+      "split": "train",
+      "class": "bruit",
+      "source": "jolann",
+      "source_type": "unverified",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "bruit",
+      "source": "oscar",
+      "source_type": "real",
+      "count": 31
+    },
+    {
+      "split": "train",
+      "class": "bruit",
+      "source": "oscar",
+      "source_type": "synthetic",
+      "count": 169
+    },
+    {
+      "split": "train",
+      "class": "bruit",
+      "source": "paco",
+      "source_type": "real",
+      "count": 62
+    },
+    {
+      "split": "train",
+      "class": "bruit",
+      "source": "romain",
+      "source_type": "real",
+      "count": 39
+    },
+    {
+      "split": "train",
+      "class": "cercle",
+      "source": "aude",
+      "source_type": "real",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "cercle",
+      "source": "jolann",
+      "source_type": "unverified",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "cercle",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 40
+    },
+    {
+      "split": "train",
+      "class": "cercle",
+      "source": "mahel",
+      "source_type": "synthetic",
+      "count": 150
+    },
+    {
+      "split": "train",
+      "class": "cercle",
+      "source": "maxime",
+      "source_type": "unverified",
+      "count": 200
+    },
+    {
+      "split": "train",
+      "class": "cercle",
+      "source": "oscar",
+      "source_type": "real",
+      "count": 34
+    },
+    {
+      "split": "train",
+      "class": "cercle",
+      "source": "oscar",
+      "source_type": "synthetic",
+      "count": 166
+    },
+    {
+      "split": "train",
+      "class": "cercle",
+      "source": "paco",
+      "source_type": "real",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "cercle",
+      "source": "romain",
+      "source_type": "real",
+      "count": 102
+    },
+    {
+      "split": "train",
+      "class": "cercle",
+      "source": "romain",
+      "source_type": "synthetic",
+      "count": 98
+    },
+    {
+      "split": "train",
+      "class": "eclair",
+      "source": "aude",
+      "source_type": "real",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "eclair",
+      "source": "jolann",
+      "source_type": "unverified",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "eclair",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 40
+    },
+    {
+      "split": "train",
+      "class": "eclair",
+      "source": "mahel",
+      "source_type": "synthetic",
+      "count": 150
+    },
+    {
+      "split": "train",
+      "class": "eclair",
+      "source": "maxime",
+      "source_type": "unverified",
+      "count": 200
+    },
+    {
+      "split": "train",
+      "class": "eclair",
+      "source": "oscar",
+      "source_type": "real",
+      "count": 31
+    },
+    {
+      "split": "train",
+      "class": "eclair",
+      "source": "oscar",
+      "source_type": "synthetic",
+      "count": 169
+    },
+    {
+      "split": "train",
+      "class": "eclair",
+      "source": "paco",
+      "source_type": "real",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "eclair",
+      "source": "romain",
+      "source_type": "real",
+      "count": 14
+    },
+    {
+      "split": "train",
+      "class": "eclair",
+      "source": "romain",
+      "source_type": "synthetic",
+      "count": 186
+    },
+    {
+      "split": "train",
+      "class": "expe",
+      "source": "aude",
+      "source_type": "real",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "expe",
+      "source": "jolann",
+      "source_type": "unverified",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "expe",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 40
+    },
+    {
+      "split": "train",
+      "class": "expe",
+      "source": "mahel",
+      "source_type": "synthetic",
+      "count": 150
+    },
+    {
+      "split": "train",
+      "class": "expe",
+      "source": "maxime",
+      "source_type": "unverified",
+      "count": 200
+    },
+    {
+      "split": "train",
+      "class": "expe",
+      "source": "oscar",
+      "source_type": "real",
+      "count": 27
+    },
+    {
+      "split": "train",
+      "class": "expe",
+      "source": "oscar",
+      "source_type": "synthetic",
+      "count": 173
+    },
+    {
+      "split": "train",
+      "class": "expe",
+      "source": "paco",
+      "source_type": "real",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "expe",
+      "source": "romain",
+      "source_type": "real",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "expe",
+      "source": "romain",
+      "source_type": "synthetic",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "huit",
+      "source": "aude",
+      "source_type": "real",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "huit",
+      "source": "jolann",
+      "source_type": "unverified",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "huit",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 40
+    },
+    {
+      "split": "train",
+      "class": "huit",
+      "source": "mahel",
+      "source_type": "synthetic",
+      "count": 150
+    },
+    {
+      "split": "train",
+      "class": "huit",
+      "source": "maxime",
+      "source_type": "unverified",
+      "count": 200
+    },
+    {
+      "split": "train",
+      "class": "huit",
+      "source": "oscar",
+      "source_type": "real",
+      "count": 26
+    },
+    {
+      "split": "train",
+      "class": "huit",
+      "source": "oscar",
+      "source_type": "synthetic",
+      "count": 174
+    },
+    {
+      "split": "train",
+      "class": "huit",
+      "source": "paco",
+      "source_type": "real",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "huit",
+      "source": "romain",
+      "source_type": "real",
+      "count": 45
+    },
+    {
+      "split": "train",
+      "class": "huit",
+      "source": "romain",
+      "source_type": "synthetic",
+      "count": 155
+    },
+    {
+      "split": "train",
+      "class": "triangle",
+      "source": "aude",
+      "source_type": "real",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "triangle",
+      "source": "jolann",
+      "source_type": "unverified",
+      "count": 100
+    },
+    {
+      "split": "train",
+      "class": "triangle",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 40
+    },
+    {
+      "split": "train",
+      "class": "triangle",
+      "source": "mahel",
+      "source_type": "synthetic",
+      "count": 150
+    },
+    {
+      "split": "train",
+      "class": "triangle",
+      "source": "maxime",
+      "source_type": "unverified",
+      "count": 200
+    },
+    {
+      "split": "train",
+      "class": "triangle",
+      "source": "oscar",
+      "source_type": "real",
+      "count": 36
+    },
+    {
+      "split": "train",
+      "class": "triangle",
+      "source": "oscar",
+      "source_type": "synthetic",
+      "count": 164
+    },
+    {
+      "split": "train",
+      "class": "triangle",
+      "source": "paco",
+      "source_type": "real",
+      "count": 110
+    },
+    {
+      "split": "train",
+      "class": "triangle",
+      "source": "romain",
+      "source_type": "real",
+      "count": 13
+    },
+    {
+      "split": "train",
+      "class": "triangle",
+      "source": "romain",
+      "source_type": "synthetic",
+      "count": 187
+    },
+    {
+      "split": "validation",
+      "class": "bruit",
+      "source": "paco",
+      "source_type": "real",
+      "count": 41
+    },
+    {
+      "split": "validation",
+      "class": "cercle",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 5
+    },
+    {
+      "split": "validation",
+      "class": "eclair",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 5
+    },
+    {
+      "split": "validation",
+      "class": "expe",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 5
+    },
+    {
+      "split": "validation",
+      "class": "huit",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 5
+    },
+    {
+      "split": "validation",
+      "class": "triangle",
+      "source": "mahel",
+      "source_type": "real",
+      "count": 5
+    }
+  ],
+  "correction_entries": 1744,
+  "records": 6052
+}
